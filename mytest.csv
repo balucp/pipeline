@@ -1,0 +1,10 @@
+KeyID,Patient Name,Gender,Race,Age,LinkedCaseID,Case Type Description,Created Date,Blood Pressure Systolic NIBP for Nurse Charting Vital Signs,Heart Rate BPM for Nurse Charting Vital Signs,O2 Saturation for Nurse Charting Vital Signs,Respiration Breadths Per Min for Nurse Charting Vital Signs,Temperature for Nurse Charting Vital Signs
+537,BALU C P,MALE,Chinese,25,C1051,Inpatient,2020-02-20 22:06:00,121.0,114.0,94.0,20.0,37.0
+537,BALU C P,MALE,Chinese,25,C1051,Inpatient,2020-02-20 22:51:00,,,91.0,,
+537,BALU C P,MALE,Chinese,25,C1051,Inpatient,2020-02-20 22:52:00,,,96.0,,
+537,BALU C P,MALE,Chinese,25,C1051,Inpatient,2020-02-20 23:07:00,113.0,125.0,97.0,21.0,36.900001525878906
+537,BALU C P,MALE,Chinese,25,C1051,Inpatient,2020-02-21 00:13:00,101.0,130.0,98.0,24.0,36.400001525878906
+537,ANURAJ KR,MALE,Chinese,32,C1051,Inpatient,2020-02-21 01:03:00,118.0,124.0,99.0,22.0,
+537,ANURAJ KR,MALE,Chinese,32,C1051,Inpatient,2020-02-21 02:00:00,100.0,119.0,99.0,21.0,36.5
+537,ANURAJ KR,MALE,Chinese,32,C1051,Inpatient,2020-02-21 03:13:00,107.0,113.0,100.0,22.0,
+537,ANURAJ KR,MALE,Chinese,32,C1051,Inpatient,2020-02-21 04:13:00,100.0,115.0,99.0,20.0,

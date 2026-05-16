@@ -1,0 +1,5 @@
+LinkedCaseID,Created Date,KeyID,Gender,Age,Heart Rate BPM for Nurse Charting Vital Signs,O2 Saturation for Nurse Charting Vital Signs,Respiration Breadths Per Min for Nurse Charting Vital Signs
+C1051,2020-02-22 03:04:00,537,MALE,80,111,100,19
+C1051,2020-02-22 03:18:00,537,MALE,80,110,100,19
+C1051,2020-02-22 03:34:00,537,MALE,80,113,100,18
+C1051,2020-02-22 03:55:00,537,MALE,80,111,100,19
